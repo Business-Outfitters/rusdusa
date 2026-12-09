@@ -1,5 +1,0 @@
-@import "tailwindcss";
-@import "@medusajs/ui-preset/theme.css";
-@import "./app.css";
-
-@source "../../../design-system/ui/src";
